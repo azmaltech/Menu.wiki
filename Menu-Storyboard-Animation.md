@@ -1,18 +1,20 @@
 
 import UIKit
 
-class ViewController2: UIViewController {
-    @IBOutlet weak var menuBtn: UIButton!
+     class ViewController2: UIViewController {
+
+
+           @IBOutlet weak var menuBtn: UIButton!
     
-    @IBOutlet weak var menuViewContraint: NSLayoutConstraint!
+         @IBOutlet weak var menuViewContraint: NSLayoutConstraint!
     
     
-    @IBAction func menuTap(_ sender: UIButton) {
+         @IBAction func menuTap(_ sender: UIButton) {
         
         
-      manuContraint()
+           manuContraint()
         
-    }
+        }
    
     @IBOutlet weak var backgroundBtnContraint: NSLayoutConstraint!
     
