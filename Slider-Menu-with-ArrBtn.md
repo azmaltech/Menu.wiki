@@ -121,7 +121,7 @@ func setupLeftAndRightArrow() {
 internal  override func collectionView(_ collectionView: UICollectionView, willDisplay cell: UICollectionViewCell, forItemAt indexPath: IndexPath) {
         // count here according cell showing in view
         //left button
-        if (indexPath.item < 8){
+if (indexPath.item < 8){
             arrow_leftBtn.isHidden = true
         }else {
             arrow_leftBtn.isHidden = false
@@ -129,7 +129,7 @@ internal  override func collectionView(_ collectionView: UICollectionView, willD
         
         //for right button
         
-        if (indexPath.item > Category.animals.count - 7){
+if (indexPath.item > Category.animals.count - 7){
                arrowRight_bottomBtn.isHidden = true
            }else {
                arrowRight_bottomBtn.isHidden = false
