@@ -1,6 +1,5 @@
 import UIKit
 import Foundation
-
 class ListCollectionView: UICollectionViewController, UICollectionViewDelegateFlowLayout{
     
     
@@ -29,7 +28,7 @@ class ListCollectionView: UICollectionViewController, UICollectionViewDelegateFl
   
     
     
-    lazy var arrow_leftBtn: UIButton = {
+ lazy var arrow_leftBtn: UIButton = {
         let btn = UIButton()
         btn.setImage(UIImage(named: "arrow_right"), for: .normal)
         btn.transform = btn.transform.rotated(by: CGFloat(Double.pi / 1))
@@ -46,7 +45,7 @@ class ListCollectionView: UICollectionViewController, UICollectionViewDelegateFl
         self.moveToFrame(contentOffset: contentOffset)
     }
     
-    lazy var arrowRight_bottomBtn: UIButton = {
+lazy var arrowRight_bottomBtn: UIButton = {
         let btn = UIButton()
         btn.setImage(UIImage(named: "arrow_right"), for: .normal)
         btn.layer.borderColor = UIColor.gray.cgColor
@@ -57,20 +56,20 @@ class ListCollectionView: UICollectionViewController, UICollectionViewDelegateFl
         return btn
     }()
     
-    @objc func arrowRightBtnClick() {
+ @objc func arrowRightBtnClick() {
         let collectionBounds = self.collectionView!.bounds
         let contentOffset = CGFloat(floor((self.collectionView!.contentOffset.x) + (collectionBounds.size.width)))
         self.moveToFrame(contentOffset: contentOffset)
     }
     
-    func moveToFrame(contentOffset : CGFloat) {
+func moveToFrame(contentOffset : CGFloat) {
         let frame: CGRect = CGRect(x : contentOffset ,y : (self.collectionView!.contentOffset.y) ,width : (self.collectionView!.frame.width),height : (self.collectionView!.frame.height))
         self.collectionView!.scrollRectToVisible(frame, animated: false)
     }
     
     
     
-    func setupLeftAndRightArrow() {
+func setupLeftAndRightArrow() {
         
         arrow_leftBtn.layer.borderWidth = ViewSize.width / 200
         arrow_leftBtn.layer.cornerRadius = ViewSize.width / 16
