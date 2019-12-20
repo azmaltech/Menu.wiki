@@ -118,7 +118,7 @@ func setupLeftAndRightArrow() {
         return 5
     }
     
-    internal  override func collectionView(_ collectionView: UICollectionView, willDisplay cell: UICollectionViewCell, forItemAt indexPath: IndexPath) {
+internal  override func collectionView(_ collectionView: UICollectionView, willDisplay cell: UICollectionViewCell, forItemAt indexPath: IndexPath) {
         // count here according cell showing in view
         //left button
         if (indexPath.item < 8){
