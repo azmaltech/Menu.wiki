@@ -39,7 +39,7 @@ class ListCollectionView: UICollectionViewController, UICollectionViewDelegateFl
         return btn
     }()
     
-    @objc func arrowLeftBtnClick() {
+@objc func arrowLeftBtnClick() {
         let collectionBounds = self.collectionView!.bounds
         let contentOffset = CGFloat(floor((self.collectionView!.contentOffset.x) - (collectionBounds.size.width)))
         self.moveToFrame(contentOffset: contentOffset)
@@ -56,7 +56,7 @@ lazy var arrowRight_bottomBtn: UIButton = {
         return btn
     }()
     
- @objc func arrowRightBtnClick() {
+@objc func arrowRightBtnClick() {
         let collectionBounds = self.collectionView!.bounds
         let contentOffset = CGFloat(floor((self.collectionView!.contentOffset.x) + (collectionBounds.size.width)))
         self.moveToFrame(contentOffset: contentOffset)
